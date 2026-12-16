@@ -1,0 +1,10 @@
+
+class: CampusIssue
+table: campus_issue
+
+fields:
+  title: String
+  description: String
+  category: String
+  status: String
+  createdAt: DateTime
