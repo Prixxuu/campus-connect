@@ -1,0 +1,6 @@
+
+project:
+  projectId: "campus-connect-priyanshu"
+  scripts:
+    pre_deploy:
+      - "serverpod generate"
